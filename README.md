@@ -12,8 +12,7 @@ Frontend developer building small, inspectable developer tools and plain-Markdow
 
 ## Open to work
 
-Available for full-time. Focus: frontend development and real stack.
-
+Available for full-time. Location: Argentina (UTC-3). Focus: frontend development, TypeScript, Python, and C++.
 Reach me on [X (@1uqez)](https://x.com/1uqez) or 4lurid@gmail.com.
 
 ## Account history
